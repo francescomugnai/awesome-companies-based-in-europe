@@ -574,6 +574,14 @@ By opting for local providers, you can have greater confidence that the services
 - [Site](https://pirsch.io/) - [Privacy policy](https://pirsch.io/privacy)
 - 🥇[ProductHunt](https://www.producthunt.com/products/pirsch-analytics)
 
+#### **🇩🇪 TrustAnalytics**
+
+- **🇪🇺 Data centers:** European Union
+- **Free plan:** Yes
+- **Self hosted:** No
+- **Open source:** No
+- [Site](https://www.trustcomponent.com/en/products/analytics) - [Privacy policy](https://www.trustcomponent.com/en/legal/privacy-policy)
+
 #### **🇩🇪 Visitor Analytics**
 
 - **Free plan:** Yes
